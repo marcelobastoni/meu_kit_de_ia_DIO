@@ -58,7 +58,15 @@ _Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
 
 ### Meus Atalhos
 
-Adaptei o modelo **Pesquisar um Assunto** (01-prompts/03) para a minha busca de recolocação profissional. Troquei as instruções genéricas por critérios de vaga (modalidade, região e cargos-alvo) e defini uma tabela padrão para comparar as vagas. **Fica fixo:** os critérios, as instruções de busca e conferência e o formato da tabela. **Muda a cada uso:** o período de publicação e, eventualmente, o cargo pesquisado.
+Adaptei dois modelos do kit para tarefas que se repetem na minha semana:
+
+1. Pesquisar um Assunto (`01-prompts/03`): usado na minha busca de recolocação profissional. Troquei as instruções genéricas por critérios de vaga (modalidade, região e cargos-alvo), pedi a separação entre o que está no anúncio e o que é dedução da IA e defini uma tabela padrão para comparar as vagas.
+- Fica fixo: os critérios de vaga, as instruções de busca e conferência e o formato da tabela.
+- Muda a cada uso: o período de publicação e, eventualmente, o cargo pesquisado.
+
+2. Escrever e Melhorar Textos (`01-prompts/01`): usado nas legendas do Instagram do meu projeto de conteúdo sobre futebol. Fixei o contexto do perfil, a linha editorial neutra e a estrutura da legenda. No primeiro teste, percebi que o formato curto não comportava a análise da tabela e que, sem dados reais, a IA poderia inventar pontuações. Por isso, troquei o corpo por tópicos, transformei o conteúdo base em uma etapa de pesquisa em fontes confiáveis, com conferência em duas fontes, e passei a pedir, no final, a separação entre os fatos encontrados (com fonte) e as sugestões da IA.
+- Fica fixo: o contexto do perfil, as regras de pesquisa e de não inventar dados, a estrutura da legenda e a separação entre fato e sugestão.
+- Muda a cada uso: o tema do post (rodada, campeonato, notícia), que ajusto na instrução.
 
 Quero pesquisar as vagas de Gestor de TI, publicadas entre 01/11/2026 e 30/11/2026 para decidir em quais me candidatar.
 
@@ -71,11 +79,40 @@ Critérios: vagas 100% remotas no Brasil ou híbridas no Grande Rio (RJ). Consid
 5. Ao final, resuma quais vagas atendem melhor aos critérios e o que ainda preciso verificar antes de me candidatar.
 
 Formato desejado: tabela com Cargo | Empresa | Senioridade | Modalidade | Local | Salário (se informado) | Data | Link.
-```
-```
 
-```text
-Cole aqui o seu segundo atalho, já adaptado.
+```
+CONTEXTO
+Estou escrevendo legendas para o Instagram da Tribuna FC (@tribunafcbr), perfil de futebol que cobre as principais ligas europeias e o futebol sul-americano, com o slogan "Muito além dos 90 minutos". A linha editorial é neutra: não torcemos por nenhum clube. O público são torcedores de vários times que querem informação rápida e confiável.
+
+INSTRUÇÃO
+Ajude a escrever a legenda de um post sobre a rodada mais recente do Campeonato Brasileiro Série A, mostrando a situação dos times na briga por vagas na Libertadores (fase de grupos e pré-Libertadores), na Sul-Americana e na luta contra o rebaixamento.
+
+OBJETIVO
+Quero que o seguidor entenda, em poucos segundos, como ficou a disputa no topo e na parte de baixo da tabela, e seja estimulado a comentar.
+
+PESQUISA
+- Busque a classificação atualizada, os resultados da rodada e o número de vagas de cada competição neste ano.
+- Use apenas fontes confiáveis: site oficial da CBF, ge.globo, ESPN ou UOL Esporte.
+- Confira a tabela em pelo menos duas fontes. Se houver divergência, me avise e não use o dado divergente.
+- Informe o número da rodada, quantas rodadas faltam, as fontes usadas e a data e hora da consulta.
+
+FORMATO
+- Primeira linha forte (gancho), com no máximo 10 palavras.
+- Corpo em tópicos curtos, em três blocos: "Briga pela Libertadores", "Sul-Americana" e "Luta contra o rebaixamento", com o nome do time e os pontos.
+- Uma pergunta no final para gerar comentários.
+- No máximo 3 emojis, sem exagero.
+- 5 a 8 hashtags relevantes no final, misturando gerais (#futebol) e específicas (#Brasileirão e clubes citados).
+- Tom informal e jornalístico, sem torcer por nenhum lado.
+- Entregue 2 opções de legenda para eu escolher.
+
+REGRAS
+- Use apenas dados encontrados nas fontes. Não invente placar, pontuação, posição, autor de gol, porcentagem de chance ou declaração.
+- Ao falar de chances, use apenas cálculo matemático: quantos pontos cada time ainda pode alcançar com as rodadas que faltam.
+- Se não encontrar algum dado com segurança, diga isso em vez de completar.
+- Ao final, separe em duas listas:
+  1. Fatos encontrados: cada dado usado na legenda, com a fonte.
+  2. Sugestões da IA: o texto, o gancho, a pergunta e as hashtags.
+
 ```
 
 ### Minha Delegação
