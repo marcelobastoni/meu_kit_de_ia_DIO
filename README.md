@@ -58,14 +58,12 @@ _Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei o modelo **Pesquisar um Assunto** (01-prompts/03) para a minha busca de recolocação profissional. Troquei as instruções genéricas por critérios de vaga (modalidade, região e cargos-alvo) e defini uma tabela padrão para comparar as vagas. **Fica fixo:** os critérios, as instruções de busca e conferência e o formato da tabela. **Muda a cada uso:** o período de publicação e, eventualmente, o cargo pesquisado.
 
-```text
-**Quero pesquisar as vagas de Gestor de TI, publicadas entre 01/11/2026 e 30/11/2026 para decidir em quais me candidatar.**
+Quero pesquisar as vagas de Gestor de TI, publicadas entre 01/11/2026 e 30/11/2026 para decidir em quais me candidatar.
 
 Critérios: vagas 100% remotas no Brasil ou híbridas no Grande Rio (RJ). Considere também Coordenador de TI e Analista de TI Sênior/Pleno.\
 
-```text
 1. Busque em fontes de vagas (LinkedIn, Gupy, Indeed, sites das empresas) e informe o link de cada vaga.
 2. Separe o que está escrito no anúncio (fato) do que você está deduzindo (ex.: senioridade não informada).
 3. Mostre a data de publicação de cada vaga e sinalize as que parecem encerradas ou duplicadas.
