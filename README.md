@@ -119,8 +119,36 @@ REGRAS
 
 ### Minha Delegação
 
-```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+```
+OBJETIVO
+Preparar minha lista semanal de vagas: encontrar as vagas publicadas nos últimos 7 dias, selecionar as 5 mais aderentes ao meu perfil e deixar pronto um rascunho de mensagem de candidatura para cada uma.
+
+CONTEXTO
+Sou profissional de TI com mais de 25 anos de experiência, com passagem recente pela coordenação de TI na área hospitalar e MBAs em Gestão Hospitalar e Engenharia de Software. Busco cargos de Gestor ou Coordenador de TI, ou Analista de TI Sênior/Pleno, em vagas 100% remotas no Brasil ou híbridas no Grande Rio (RJ). Vagas na área de saúde são um diferencial.
+
+RECURSOS
+- Meu perfil do LinkedIn, anexado em PDF.
+- Meu currículo em PDF, no meu Google Drive: https://drive.google.com/file/d/1tOVTwQ2a8d40Xyo9OY8gJqU4oPsGqR0p/view?usp=drive_link.
+- Busca na web em sites de vagas (LinkedIn, Gupy, Indeed, Vagas.com e sites das empresas).
+- O meu atalho de pesquisa de vagas, como referência para o formato da tabela.
+Use o perfil e o currículo apenas como base para comparar requisitos e experiência. Se houver divergência entre os dois, me avise.
+
+LIMITES
+- Não se candidatar a nenhuma vaga.
+- Não enviar mensagens, e-mails nem conexões em nome de ninguém.
+- No Google Drive, apenas ler o currículo: não editar, mover, renomear, excluir nem compartilhar arquivos.
+- Não criar contas nem preencher formulários.
+- Não inventar requisitos, salários ou dados de vagas. Se a informação não estiver no anúncio, escreva "não informado".
+- Entregar tudo como rascunho para minha revisão.
+
+SUCESSO
+- Tabela com as vagas encontradas: Cargo | Empresa | Senioridade | Modalidade | Local | Data | Link.
+- Top 5 com o motivo da escolha (requisitos que atendo e o que me falta).
+- Rascunho de mensagem curta de candidatura para cada vaga do top 5.
+- Separação entre fatos do anúncio e sugestões da IA.
+- Todos os links abrindo vagas ativas.
+
+Antes de começar, mostre como pretende realizar essa tarefa.
 ```
 
 ### O Plano da IA
