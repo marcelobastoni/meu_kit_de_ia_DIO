@@ -153,12 +153,15 @@ Antes de começar, mostre como pretende realizar essa tarefa.
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+<img width="661" height="276" alt="image" src="https://github.com/user-attachments/assets/e842946c-af6c-4689-887d-096cc09d06a6" />
+
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+<img width="642" height="745" alt="image" src="https://github.com/user-attachments/assets/bda15285-1979-4e62-9493-7f089f31cd9e" />
+
+A IA entregou 18 vagas encontradas, o top 5 com a justificativa de cada escolha e os rascunhos de mensagem. Antes de usar, conferi o resultado com o checklist Pare, Confira, Use: abri 5 links e confirmei que as vagas estavam ativas e batiam com os critérios de modalidade e região, e verifiquei se os requisitos citados estavam de fato nos anúncios. Encontrei divergências: uma vaga já estava encerrada e foi descartada. Os rascunhos de mensagem foram revisados por mim, e a decisão de candidatura e o envio continuam sendo meus.
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+A busca de vagas, que antes me tomava 4 horas por semana, agora começa com uma lista filtrada e comparada com o meu perfil. O maior aprendizado foi pedir o plano antes da execução e definir limites claros: a IA prepara e eu decido o que sai. Com os atalhos, também padronizei as legendas do meu projeto de conteúdo, separando sempre o que é fato do que é sugestão da IA. O próximo passo é agendar a busca de vagas para rodar sozinha toda segunda-feira.
