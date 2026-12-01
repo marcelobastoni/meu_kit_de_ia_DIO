@@ -82,6 +82,7 @@ Critérios: vagas 100% remotas no Brasil ou híbridas no Grande Rio (RJ). Consid
 Formato desejado: tabela com Cargo | Empresa | Senioridade | Modalidade | Local | Salário (se informado) | Data | Link.
 
 ```
+```
 CONTEXTO
 Estou escrevendo legendas para o Instagram da Tribuna FC (@tribunafcbr), perfil de futebol que cobre as principais ligas europeias e o futebol sul-americano, com o slogan "Muito além dos 90 minutos". A linha editorial é neutra: não torcemos por nenhum clube. O público são torcedores de vários times que querem informação rápida e confiável.
 
