@@ -68,6 +68,7 @@ Adaptei dois modelos do kit para tarefas que se repetem na minha semana:
 - Fica fixo: o contexto do perfil, as regras de pesquisa e de não inventar dados, a estrutura da legenda e a separação entre fato e sugestão.
 - Muda a cada uso: o tema do post (rodada, campeonato, notícia), que ajusto na instrução.
 
+```
 Quero pesquisar as vagas de Gestor de TI, publicadas entre 01/11/2026 e 30/11/2026 para decidir em quais me candidatar.
 
 Critérios: vagas 100% remotas no Brasil ou híbridas no Grande Rio (RJ). Considere também Coordenador de TI e Analista de TI Sênior/Pleno.\
