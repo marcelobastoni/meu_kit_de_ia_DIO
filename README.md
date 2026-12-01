@@ -61,7 +61,19 @@ _Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
 _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+**Quero pesquisar as vagas de Gestor de TI, publicadas entre 01/11/2026 e 30/11/2026 para decidir em quais me candidatar.**
+
+Critérios: vagas 100% remotas no Brasil ou híbridas no Grande Rio (RJ). Considere também Coordenador de TI e Analista de TI Sênior/Pleno.\
+
+```text
+1. Busque em fontes de vagas (LinkedIn, Gupy, Indeed, sites das empresas) e informe o link de cada vaga.
+2. Separe o que está escrito no anúncio (fato) do que você está deduzindo (ex.: senioridade não informada).
+3. Mostre a data de publicação de cada vaga e sinalize as que parecem encerradas ou duplicadas.
+4. Sinalize divergências quando a mesma vaga aparecer com informações diferentes em fontes distintas.
+5. Ao final, resuma quais vagas atendem melhor aos critérios e o que ainda preciso verificar antes de me candidatar.
+
+Formato desejado: tabela com Cargo | Empresa | Senioridade | Modalidade | Local | Salário (se informado) | Data | Link.
+```
 ```
 
 ```text
